@@ -12,3 +12,7 @@ Navigation :
 Bras :  
 
 Pince : 
+
+Text-to-speech : wm_tts
+
+Depends on pico2wave
