@@ -1,11 +1,9 @@
-Contact
+# Contact
 
-1100 Rue Notre-Dame Ouest Montréal, Qc, H3C 1K3
+1100 Rue Notre-Dame Ouest Montréal, Qc, H3C 1K3 (A-1728)
 
-Téléphone: +1-514-396-8800 #7408
+Telephone: +1-514-396-8800 #7408
 
-Courriel: walking@ens.etsmtl.ca
+Mail: walking@ens.etsmtl.ca
 
-Site web: http://wm.etsmtl.ca
-
-Salle: A-1728 (corridor des clubs)
+Website: http://wm.etsmtl.ca
