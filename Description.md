@@ -1,9 +1,14 @@
 ### Vision
-Camera : 
-Détection faciale :
+Camera :  
+
+Détection faciale :  
+
 Détection d'objets : 
 
-Lidar : 
-Navigation : 
-Bras : 
+Lidar :  
+
+Navigation :  
+
+Bras :  
+
 Pince : 
