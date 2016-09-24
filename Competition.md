@@ -1,0 +1,1 @@
+2016 Robocup@home 2016 rulebook 
