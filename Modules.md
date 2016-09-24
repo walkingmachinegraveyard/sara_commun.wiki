@@ -19,7 +19,7 @@
 ##Claw
 [[robotiq|http://wiki.ros.org/robotiq]]
 
-##Speech recognizer
+##Speech recognizer ([[sara_vocab|https://github.com/WalkingMachine/sara_commun/tree/master/sara_vocab]])
 [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
 
 ##Text-to-speech ([[wm_tts|https://github.com/WalkingMachine/sara_commun/tree/master/wm_tts]])
