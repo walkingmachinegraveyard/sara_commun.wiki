@@ -1,7 +1,7 @@
 ### Vision
 Camera : [[openni2_launch|http://wiki.ros.org/openni2_launch]] 
 
-Détection faciale :  
+Détection faciale : [[cob_people_detection|http://wiki.ros.org/cob_people_detection]]  
 
 Détection d'objets : 
 
