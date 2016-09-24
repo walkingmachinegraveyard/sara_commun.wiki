@@ -26,3 +26,6 @@
 Depends on : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
 
 ##QR code recognition ([[zbar_ros|https://github.com/WalkingMachine/sara_commun/tree/master/zbar_ros]])
+
+##People follower ([[wm_people_follower|https://github.com/WalkingMachine/sara_commun/tree/master/wm_people_follower]])
+Depends on : [[leg_detector|http://wiki.ros.org/leg_detector]]
