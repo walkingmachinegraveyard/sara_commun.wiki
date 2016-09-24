@@ -7,12 +7,12 @@ Détection d'objets : [[Object Recognition Kitchen (ORK)|http://wg-perception.gi
 
 Lidar : [[hokuyo_node|http://wiki.ros.org/hokuyo_node]]
 
-Navigation :  
+Navigation : [[navigation|http://wiki.ros.org/navigation]] 
 
-Bras :  
+Bras : [[jaco_ros|http://wiki.ros.org/jaco_ros]]
 
-Pince : 
+Pince : [[robotiq|http://wiki.ros.org/robotiq]]
 
-Text-to-speech : wm_tts
+Speech recognizer : [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
 
-Depends on pico2wave
+Text-to-speech : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
