@@ -14,6 +14,7 @@
 [[navigation|http://wiki.ros.org/navigation]] 
 
 ##Arm
+
 [[jaco_ros|http://wiki.ros.org/jaco_ros]]
 
 ##Claw
@@ -29,3 +30,8 @@ Depends on : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-t
 
 ##People follower ([[wm_people_follower|https://github.com/WalkingMachine/sara_commun/tree/master/wm_people_follower]])
 Depends on : [[leg_detector|http://wiki.ros.org/leg_detector]]
+
+##Planner
+-roslaunch sara_description sara_description.launch
+-roslaunch wm_arm_driver wm_arm_driver.launch
+-rosrun wm_robocup2016 stage1_manipulation.py
