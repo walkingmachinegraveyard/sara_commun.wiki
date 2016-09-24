@@ -20,7 +20,7 @@
 [[robotiq|http://wiki.ros.org/robotiq]]
 
 ##Speech recognizer ([[sara_vocab|https://github.com/WalkingMachine/sara_commun/tree/master/sara_vocab]])
-[[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
+Depends on : [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
 
 ##Text-to-speech ([[wm_tts|https://github.com/WalkingMachine/sara_commun/tree/master/wm_tts]])
 Depends on : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
