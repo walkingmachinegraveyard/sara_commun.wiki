@@ -22,5 +22,7 @@
 ##Speech recognizer
 [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
 
-##Text-to-speech
-[[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
+##Text-to-speech ([[wm_tts|https://github.com/WalkingMachine/sara_commun/tree/master/wm_tts]])
+Depends on : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
+
+##QR code recognition ([[zbar_ros|https://github.com/WalkingMachine/sara_commun/tree/master/zbar_ros]])
