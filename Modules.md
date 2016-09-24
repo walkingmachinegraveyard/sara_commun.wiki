@@ -1,5 +1,5 @@
 ### Vision
-Camera :  
+Camera : [[openni2_launch|http://wiki.ros.org/openni2_launch]] 
 
 Détection faciale :  
 
