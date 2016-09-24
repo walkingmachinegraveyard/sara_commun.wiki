@@ -33,5 +33,7 @@ Depends on : [[leg_detector|http://wiki.ros.org/leg_detector]]
 
 ##Planner
 -roslaunch sara_description sara_description.launch
+
 -roslaunch wm_arm_driver wm_arm_driver.launch
+
 -rosrun wm_robocup2016 stage1_manipulation.py
