@@ -1,24 +1,26 @@
 ##Camera
-[[openni2_launch|http://wiki.ros.org/openni2_launch]] 
+Depends on : [[openni2_launch|http://wiki.ros.org/openni2_launch]] 
 
 ##Facial recognition
-[[cob_people_detection|http://wiki.ros.org/cob_people_detection]]  
+Depends on : [[cob_people_detection|http://wiki.ros.org/cob_people_detection]]  
 
 ##Object recognition
-[[Object Recognition Kitchen (ORK)|http://wg-perception.github.io/object_recognition_core/]]
+Depends on : [[Object Recognition Kitchen (ORK)|http://wg-perception.github.io/object_recognition_core/]]
 
 ##Lidar
-[[hokuyo_node|http://wiki.ros.org/hokuyo_node]]
+Depends on : [[hokuyo_node|http://wiki.ros.org/hokuyo_node]]
 
 ##Navigation
-[[navigation|http://wiki.ros.org/navigation]] 
+Depends on : [[navigation|http://wiki.ros.org/navigation]] 
 
-##Arm
+##Drive ([[wm_odometry_feedback|https://github.com/WalkingMachine/sara_commun/tree/master/wm_odometry_feedback]])
+Depends on : [[roboteq_driver|http://wiki.ros.org/roboteq_driver]]
 
-[[jaco_ros|http://wiki.ros.org/jaco_ros]]
+##Arm ([[wm_arm|https://github.com/WalkingMachine/sara_commun/tree/master/wm_arm]])
+Depends on : [[jaco_ros|http://wiki.ros.org/jaco_ros]]
 
-##Claw
-[[robotiq|http://wiki.ros.org/robotiq]]
+##Robotic hand ([[wm_hand|https://github.com/WalkingMachine/sara_commun/tree/master/wm_hand]])
+Depends on : [[robotiq|http://wiki.ros.org/robotiq]]
 
 ##Speech recognizer ([[sara_vocab|https://github.com/WalkingMachine/sara_commun/tree/master/sara_vocab]])
 Depends on : [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
