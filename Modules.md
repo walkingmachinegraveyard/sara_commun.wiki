@@ -4,7 +4,7 @@ Depends on : [[openni2_launch|http://wiki.ros.org/openni2_launch]]
 ##Facial recognition
 Depends on : [[cob_people_detection|http://wiki.ros.org/cob_people_detection]]  
 
-##Object recognition
+##Object recognition ([[wm_ork|https://github.com/WalkingMachine/sara_commun/tree/master/wm_ork]])
 Depends on : [[Object Recognition Kitchen (ORK)|http://wg-perception.github.io/object_recognition_core/]]
 
 ##Lidar
