@@ -29,7 +29,7 @@ Depends on : [[pocketsphinx|http://wiki.ros.org/pocketsphinx]]
 Depends on : [[pico2wave|http://askubuntu.com/questions/53896/natural-sounding-text-to-speech]]
 
 ##QR code recognition ([[zbar_ros|https://github.com/WalkingMachine/sara_commun/tree/master/zbar_ros]])
-
+Depends on : [[zbar_ros|http://wiki.ros.org/zbar_ros]]
 ##Head movement ([[wm_dynamixel_controller|https://github.com/WalkingMachine/sara_commun/tree/master/wm_dynamixel_controller]])
 
 ##People follower ([[wm_people_follower|https://github.com/WalkingMachine/sara_commun/tree/master/wm_people_follower]])
