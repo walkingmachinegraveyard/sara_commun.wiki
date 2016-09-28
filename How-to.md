@@ -1,1 +1,10 @@
-#How To
+##Setup PS3 bluetooth controller (https://help.ubuntu.com/community/Sixaxis)
+1. sudo apt-add-repository ppa:falk-t-j/qtsixa
+2. sudo apt-get update
+3. sudo apt-get install sixad
+4. Connect your ps3 controller to your computer via usb and run : sudo sixpair
+5. Unplug your ps3 controller from the usb cable and run: sixad --start
+
+##Plug the drive
+
+
