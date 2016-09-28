@@ -1,4 +1,4 @@
-####([test|https://github.com/WalkingMachine/sara_commun/wiki/How-to/_edit#setup-ps3-bluetooth-controller-httpshelpubuntucomcommunitysixaxis])
+####[[test|https://github.com/WalkingMachine/sara_commun/wiki/How-to/_edit#setup-ps3-bluetooth-controller-httpshelpubuntucomcommunitysixaxis]]
 
 ##Setup PS3 bluetooth controller (https://help.ubuntu.com/community/Sixaxis)
 1. sudo apt-add-repository ppa:falk-t-j/qtsixa
