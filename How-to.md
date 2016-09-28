@@ -6,5 +6,5 @@
 5. Unplug your ps3 controller from the usb cable and run: sixad --start
 
 ##Plug the drive
-
+![](https://raw.githubusercontent.com/WalkingMachine/sara_commun/gh-pages/images/Connection%20drive.jpeg)
 
