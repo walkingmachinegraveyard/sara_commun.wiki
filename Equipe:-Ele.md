@@ -11,6 +11,8 @@
 
 ###Les projets en cours
 Ici ce trouve la liste des projets présentement en cours de développement.
+ * [Création de nouvelle battries](https://github.com/WalkingMachine/sara_commun/wiki/Battries)
+ * [Intégration de la communication CAN](https://github.com/WalkingMachine/WM-CanOpen/wiki/Home)
 
 ###Les projets en pause
 Ici ce trouve la liste des projets arrêter et la raison pour.
