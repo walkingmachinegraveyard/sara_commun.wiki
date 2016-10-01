@@ -1,5 +1,8 @@
 ## [[Home]]
 ### [[Introduction]]
+ * [[Equipe: Ele]]
+ * [[Equipe: Log]]
+ * [[Equipe: Mec]]
 
 # Contact
 
