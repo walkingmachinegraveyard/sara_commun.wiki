@@ -4,7 +4,7 @@
  * [[Equipe: Log]]
  * [[Equipe: Mec]]
 
-# Information supplémentairement
+### Information supplémentairement
  * [[Convention de codage]]
 
 # Contact
