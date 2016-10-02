@@ -8,3 +8,19 @@ Le projet est distribuer en 3 groupe:
 
 Chaque groupe s’occupe dune partie spécifique de S.A.R.A .
 
+##Github
+Github permet de stocker le projet entier de SARA (notre robot). La documentation y est aussi présente afin de mieux comprendre un projet.
+
+####Installer git sur linux via le terminal :
+ `sudo apt-get install git-all`
+
+####Tutoriel Git : 
+ * https://try.github.io/levels/1/challenges/1
+ * http://pcottle.github.io/learnGitBranching/
+
+####Génération de clé ssh :
+ * https://help.github.com/articles/generating-an-ssh-key/
+
+Utilisation de la section Projets et la section Wiki pour suivre les différents projets et produire la documentation. 
+
+
