@@ -4,7 +4,11 @@
  * [Github](Introduction#github)
   * [Installer git sur linux via le terminal](Introduction#installer-git-sur-linux-via-le-terminal-)
   * [Tutoriel Git](Introduction#tutoriel-git-)
-  * [Génération de clé ssh](Introduction#Génération-de-clé-ssh-)
+  * [Génération de clé ssh](Introduction#génération-de-clé-ssh-)
+ * [ROS](Introduction#ros)
+  * [Installer ROS Indigo](Introduction#installer-ros-indigo-)
+  * [Suivre tutoriel sur ROS](Introduction#suivre-tutoriel-sur-ros-)
+  * [Suivre les étapes d’installation de SARA](Introduction#suivre-les-étapes-dinstallation-de-sara-)
 
 #Info
 Le projet Walking Machine est un projet de l'École de technologie supérieure entièrement composé d'étudiants en ingénierie.
@@ -31,5 +35,17 @@ Github permet de stocker le projet entier de SARA (notre robot). La documentatio
  * https://help.github.com/articles/generating-an-ssh-key/
 
 Utilisation de la section Projets et la section Wiki pour suivre les différents projets et produire la documentation. 
+
+##ROS
+Système d’exploitation du robot, encore une fois, à installer sur son laptop ou utiliser les ordinateurs disponibles au local.
+
+####Installer ROS Indigo :
+ * http://wiki.ros.org/indigo/Installation/Ubuntu
+
+####Suivre tutoriel sur ROS :
+ * http://wiki.ros.org/ROS/Tutorials
+
+####Suivre les étapes d’installation de SARA :
+ * https://github.com/WalkingMachine/sara_instal
 
 
