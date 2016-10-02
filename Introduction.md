@@ -5,6 +5,7 @@
   * [Installer git sur linux via le terminal](Introduction#installer-git-sur-linux-via-le-terminal-)
   * [Tutoriel Git](Introduction#tutoriel-git-)
   * [Génération de clé ssh](Introduction#génération-de-clé-ssh-)
+ * [Google Drive](Introduction#google-drive)
  * [ROS](Introduction#ros)
   * [Installer ROS Indigo](Introduction#installer-ros-indigo-)
   * [Suivre tutoriel sur ROS](Introduction#suivre-tutoriel-sur-ros-)
@@ -35,6 +36,11 @@ Github permet de stocker le projet entier de SARA (notre robot). La documentatio
  * https://help.github.com/articles/generating-an-ssh-key/
 
 Utilisation de la section Projets et la section Wiki pour suivre les différents projets et produire la documentation. 
+
+##Google Drive
+Plusieurs documents administratifs se retrouvent sur google drive mais également de la documentation pour chaque département.
+
+> Actuellement en réorganisation, vous y serez invité en temps et lieu.
 
 ##ROS
 Système d’exploitation du robot, encore une fois, à installer sur son laptop ou utiliser les ordinateurs disponibles au local.
