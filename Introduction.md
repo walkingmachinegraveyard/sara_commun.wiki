@@ -1,3 +1,12 @@
+##Table des matières
+ * [Info](Introduction#info)
+ * [Equipe](Introduction#equipe)
+ * [Github](Introduction#github)
+  * [Installer git sur linux via le terminal](Introduction#installer-git-sur-linux-via-le-terminal-)
+  * [Tutoriel Git](Introduction#tutoriel-git-)
+  * [Génération de clé ssh](Introduction#Génération-de-clé-ssh-)
+
+#Info
 Le projet Walking Machine est un projet de l'École de technologie supérieure entièrement composé d'étudiants en ingénierie.
 
 #Equipe
