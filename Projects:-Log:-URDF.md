@@ -1,8 +1,22 @@
 #Table des matières
 
-1. [Séparation des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/URDF#s%C3%A9paration-des-urdfs)
-2. Structure
-3. Mots clés/balises
+1. [Lancer le URDF dans RViz](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#lancer-le-urdf-dans-rviz)
+2. [Séparation des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#s%C3%A9paration-des-urdfs)
+3. Structure
+4. Mots clés/balises
+
+## Lancer le URDF dans RViz
+
+Pour lancer RViz avec le URDF de S.A.R.A, il faut ouvrir des terminaux pour chacune de ces commandes
+* roscore
+* roslaunch sara_description sara_description.launch
+* roslaunch wm_arm_driver wm_arm_driver.launch
+* rviz
+
+Des que RViz est ouvert, il faudra ouvrir le projet de S.A.R.A., qui se trouve dans 
+>sara_commun/sara_moveit/launch/moveit.rviz
+
+Si le modele n'est pas visible, il faut changer "Global Options/Fixed Frame" à "base_link"
 
 ## Séparation des URDFs
 
