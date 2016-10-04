@@ -11,6 +11,7 @@
 
 ###Les projets en cours
 Ici ce trouve la liste des projets présentement en cours de développement.
+ * [Détection de la provenance d'un son en 3D](https://github.com/WalkingMachine/sara_commun/wiki/3d-Sound-Detector)
  * [Création de nouvelle battries](https://github.com/WalkingMachine/sara_commun/wiki/Battries)
  * [Intégration de la communication CAN](https://github.com/WalkingMachine/WM-CanOpen/wiki/Home)
 
