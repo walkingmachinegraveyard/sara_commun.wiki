@@ -80,4 +80,5 @@ Voici une liste qui identifie les balises qui seront utilisées dans le URDF:
  * fixed - Un "faux joint" qui ne peut pas bouger
  * revolute - Un joint qui fait des rotations sur son axe selon les limites indiquées
  * floating - Un joint qui peut bouger dans n'importe quelle direction
+
 Les autres types se retrouvent [ici](http://wiki.ros.org/urdf/XML/joint)
