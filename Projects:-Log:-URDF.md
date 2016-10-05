@@ -13,14 +13,14 @@ Pour lancer RViz avec le URDF de S.A.R.A, il faut ouvrir des terminaux `CTRL+ALT
 * roslaunch wm_arm_driver wm_arm_driver.launch
 * rviz
 
-Des que RViz est ouvert, il faudra ouvrir le projet de S.A.R.A., qui se trouve dans 
+Des que RViz s'ouvre la premiere fois, il faudra peut-être ouvrir le projet de S.A.R.A., qui se trouve dans 
 >sara_commun/sara_moveit/launch/moveit.rviz
 
-Si le modèle n'est pas visible, il faut changer "Global Options/Fixed Frame" à "base_link"
+Dans le UI de RViz, il faut changer "Global Options/Fixed Frame" à "base_link" et rajouter un objet "RobotModel"
 
 ## Séparation des URDFs
 
-En ce moment, les URDFs de sara sont dans sara_commun/sara_description/urdf/sara.urdf.xacro et robotiq_c2_model_macro.xacro. Ce dernier inclut les informations sur la pince uniquement, tandis que sara.urdf.xacro contient le reste. Pour pouvoir comprendre ce qui manquait a notre URDF pour pouvoir contrôler S.A.R.A dans RViz, j'ai regardée dans l'URDF de base du robot pr2.
+En ce moment, les URDFs de S.A.R.A. sont dans sara_commun/sara_description/urdf/sara.urdf.xacro et robotiq_c2_model_macro.xacro. Ce dernier inclut les informations sur la pince uniquement, tandis que sara.urdf.xacro contient le reste. Pour pouvoir comprendre ce qui manquait a notre URDF pour pouvoir contrôler S.A.R.A dans RViz, j'ai regardée dans l'URDF de base du robot pr2.
 
 Selon la structure des URDFs de pr2, voici la structure d'un robot:
 
