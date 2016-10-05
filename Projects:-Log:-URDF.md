@@ -64,21 +64,31 @@ La structure de base d'un URDF est identique a celui d'un XML. La seule chose qu
 
 ## Mots clés/balises
 
-Voici une liste qui identifie les balises qui seront utilisées dans le URDF:
+Voici une liste qui identifie les balises qui seront utilisées dans le URDF (Ce qui est en gras est obligatoire):
 
- * `<link>` - Prend en paramètre `name=""`. Le lien entre 2 joints dans le robot. Cette balise est utilisée pour identifier une constituante physique du robot.
+ * `<link>` - Prend en paramètre: name="". Le lien entre 2 joints dans le robot. Cette balise est utilisée pour identifier une constituante physique du robot.
     * `<visual>` - Une sous-balise de link, contient des informations sur l'apparence du lien.
         * `<geometry>` - Contient les informations sur la forme du lien
-            * `<mesh>` - Prend en paramètre `filename=""`. Permet d'utiliser un modèle en .dae pour montrer un lien
-            * `<cylinder>` - Prend en paramètre `length="0" radius="0"`. Utilise un cylindre générique pour montrer un lien
-            * `<box>` - Prend en paramètre `size="0 0 0"` en xyz. Utilise une boite générique pour montrer un lien
-        * `<origin>` - Prend en paramètre `rpy="0 0 0" xyz="0 0 0"`
+            * `<mesh>` - Prend en paramètre: **filename**="". Permet d'utiliser un modèle en .dae pour montrer un lien
+            * `<cylinder>` - Prend en paramètre: **length**="0" **radius**="0". Utilise un cylindre générique pour montrer un lien
+            * `<box>` - Prend en paramètre: **size**="0 0 0" (en xyz). Utilise une boite générique pour montrer un lien
+        * `<origin>` - Prend en paramètre: [rpy](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#rpy)="0 0 0" xyz="0 0 0"
     * `<collision>` - Une sous-balise optionnelle de link, contient des informations sur la marge de sécurité de collision du robot (utilise les mêmes sous-balises que `<visual>`
- * `<joint>` - Prend en paramètre: name="" [type](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#types)="". Un moteur (connexion entre 2 liens).
+ * `<joint>` - Prend en paramètre: **name**="" [**type**](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#types)="". Un moteur (connexion entre 2 liens).
+    * `<parent>` - Prend en paramètre: **link**="". Lien avec l’élément `<link>` parent
+    * `<child>` - Prend en paramètre: **link**="". Lien avec l’élément `<link>` enfant
+    * `<axis>` - Prend en paramètre: xyz="0 0 0". L'axe de rotation ou de translation (mettre 1 dans un des 3 choix (l'axe x, y ou z) et 0 dans les 2 autres)
+    * `<origin>` - Prend en paramètre: [rpy](https://github.com/WalkingMachine/sara_commun/wiki/Projects%3A-Log%3A-URDF#rpy)="0 0 0" xyz="0 0 0".
+    * `<limit>` - Prend en paramètre: **effort**="0" lower="0" upper="0" **velocity**="0". Balise obligatoire pour les joints de types revolute et prismatic.
+    * `<mimic>` - Prend en parametre: **joint**="" multiplier="0" offset="0". Si deux joints doivent absolument agir ensemble, utiliser cette balise dan un des deux.
 
 ###Types
- * fixed - Un "faux joint" qui ne peut pas bouger
+ * fixed - Un "faux joint" qui ne peut pas bouger. Peut ne rien contenir.
  * revolute - Un joint qui fait des rotations sur son axe selon les limites indiquées
+ * continuous - Un joint qui fait des rotations sans limites
+ * planar - Un joint qui peut bouger perpendiculairement à un axe (translation)
+ * prismatic - Un joint qui peut faire des translations selon les limites indiquées
  * floating - Un joint qui peut bouger dans n'importe quelle direction
 
-Les autres types se retrouvent [ici](http://wiki.ros.org/urdf/XML/joint)
+###RPY
+rpy est un acronyme pour "roll pitch yaw", les 3 angles utilisées, en radians, pour indiquer la position des moteurs par défaut.
