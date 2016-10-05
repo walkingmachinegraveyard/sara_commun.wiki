@@ -7,7 +7,7 @@
 
 ## Lancer le URDF dans RViz
 
-Pour lancer RViz avec le URDF de S.A.R.A, il faut ouvrir des terminaux pour chacune de ces commandes
+Pour lancer RViz avec le URDF de S.A.R.A, il faut ouvrir des terminaux `CTRL+ALT+T` pour chacune de ces commandes
 * roscore
 * roslaunch sara_description sara_description.launch
 * roslaunch wm_arm_driver wm_arm_driver.launch
