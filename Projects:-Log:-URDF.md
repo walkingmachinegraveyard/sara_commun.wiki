@@ -32,8 +32,8 @@ Selon la structure des URDFs de pr2, voici la structure d'un robot:
   * inclut tous les URDFs individuels pour les lier ensemble
  * [composante].urdf.xacro : 
   * inclut les limites des mouvements des composantes (property)
-  *inclut les [composante].gazebo.xacro et [composante].transmission.xacro, ainsi que les autres composantes nécessaires (camera, pince, etc)
-  *inclut les joints et les liens entre les parties de cette composante (modèle 3D .dae)
+  * inclut les [composante].gazebo.xacro et [composante].transmission.xacro, ainsi que les autres composantes nécessaires (camera, pince, etc)
+  * inclut les joints et les liens entre les parties de cette composante (modèle 3D .dae)
 
 ## Structure
 
