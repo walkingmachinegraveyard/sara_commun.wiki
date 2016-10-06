@@ -9,8 +9,8 @@
 
 ##Liste des projets
 * Ros-control : [git issue #8](https://github.com/WalkingMachine/sara_commun/issues/8)
-* [Stack nav](https://github.com/WalkingMachine/sara_commun/issues/10)
-* [Simulation](https://github.com/WalkingMachine/sara_commun/issues/12)
+* Stack nav : [git issue #10](https://github.com/WalkingMachine/sara_commun/issues/10)
+* Simulation : [git issue #12](https://github.com/WalkingMachine/sara_commun/issues/12)
 * [People tracking](https://github.com/WalkingMachine/sara_commun/issues/13)
 * [Facial recognition](https://github.com/WalkingMachine/sara_commun/issues/14)
 * [Mouth movement](https://github.com/WalkingMachine/sara_commun/issues/15)
