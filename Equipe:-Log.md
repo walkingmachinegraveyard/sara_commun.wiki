@@ -3,7 +3,7 @@
  * [Liste des projets](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#liste-des-projets)
   * [Les projets en cours](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-en-cours)
   * [Les projets en pause](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-en-pause)
-  * [Les projets en terminer](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-terminer)
+  * [Les projets terminés](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-terminer)
 
 ##Vue d'ensemble
 
@@ -24,12 +24,12 @@
 
 
 ###Les projets en cours
-Ici ce trouve la liste des projets présentement en cours de développement.
+Ici se trouve la liste des projets présentement en cours de développement.
 
  * [Modification des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/Projects:-Log:-URDF) : [git issue #24](https://github.com/WalkingMachine/sara_commun/issues/24) (<b>Daniel</b>)
 
 ###Les projets en pause
-Ici ce trouve la liste des projets arrêter et la raison pour.
+Ici se trouve la liste des projets arrêtés.
 
 ###Les projets terminer
-Ici ce trouve les projet terminer et intégrer a S.A.R.A
+Ici se trouve les projets terminés et intégrés à S.A.R.A
