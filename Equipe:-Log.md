@@ -5,9 +5,7 @@
   * [Les projets en pause](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-en-pause)
   * [Les projets terminés](https://github.com/WalkingMachine/sara_commun/wiki/Equipe:-Log#les-projets-terminer)
 
-##Vue d'ensemble
-
-##Liste des projets
+#Liste des projets
 * Ros-control : [git issue #8](https://github.com/WalkingMachine/sara_commun/issues/8)
 * Stack nav : [git issue #10](https://github.com/WalkingMachine/sara_commun/issues/10)
 * Simulation : [git issue #12](https://github.com/WalkingMachine/sara_commun/issues/12)
