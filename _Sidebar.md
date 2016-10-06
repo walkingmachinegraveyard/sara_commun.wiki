@@ -5,6 +5,7 @@
  * [[Equipe: Mec]]
 
 ### Information supplémentairement
+ * [[Installation]]
  * [[Modules]]
  * [[Competition]]
  * [[How to]]
