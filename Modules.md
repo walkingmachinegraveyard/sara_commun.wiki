@@ -37,7 +37,7 @@ Depends on : [[dynamixel_motor|https://github.com/arebgun/dynamixel_motor]]
 ##People follower ([[wm_people_follower|https://github.com/WalkingMachine/sara_commun/tree/master/wm_people_follower]])
 Depends on : [[leg_detector|http://wiki.ros.org/leg_detector]]
 
-##Planner
+##Arm Planner
 -roslaunch sara_description sara_description.launch
 
 -roslaunch wm_arm_driver wm_arm_driver.launch
