@@ -8,6 +8,7 @@
  * [[Modules]]
  * [[Competition]]
  * [[Convention de codage]]
+ * [[Troubleshooting]]
 
 # Contact
 
