@@ -32,4 +32,4 @@ Ici se trouve la liste des projets présentement en cours de développement.
 Ici se trouve la liste des projets arrêtés.
 
 ###Les projets terminer
-Ici se trouve les projets terminés et intégrés à S.A.R.A
+Ici se trouve les projets terminés et intégrés à S.A.R.A.
