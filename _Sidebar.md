@@ -5,8 +5,7 @@
  * [[Equipe: Mec]]
 
 ### Information supplémentairement
- 
- * [[Modules]]
+ * [[Competition]]
  * [[Competition]]
  * [[Convention de codage]]
 
