@@ -7,6 +7,7 @@
 ### Information supplémentairement
  * [[Modules]]
  * [[Competition]]
+ * [[HowTo]]
  * [[Convention de codage]]
  * [[Troubleshooting]]
 
