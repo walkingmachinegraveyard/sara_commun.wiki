@@ -11,13 +11,13 @@
 * Ros-control : [git issue #8](https://github.com/WalkingMachine/sara_commun/issues/8)
 * Stack nav : [git issue #10](https://github.com/WalkingMachine/sara_commun/issues/10)
 * Simulation : [git issue #12](https://github.com/WalkingMachine/sara_commun/issues/12)
-* [People tracking](https://github.com/WalkingMachine/sara_commun/issues/13)
-* [Facial recognition](https://github.com/WalkingMachine/sara_commun/issues/14)
-* [Mouth movement](https://github.com/WalkingMachine/sara_commun/issues/15)
-* [3D object recognition](https://github.com/WalkingMachine/sara_commun/issues/16)
-* [Arm planner](https://github.com/WalkingMachine/sara_commun/issues/18)
-* [Sound localisation](https://github.com/WalkingMachine/sara_commun/issues/19)
-* [Grasp planner](https://github.com/WalkingMachine/sara_commun/issues/22)
+* People tracking : [git issue #13](https://github.com/WalkingMachine/sara_commun/issues/13)
+* Facial recognition : [git issue #14](https://github.com/WalkingMachine/sara_commun/issues/14)
+* Mouth movement : [git issue #15](https://github.com/WalkingMachine/sara_commun/issues/15)
+* 3D object recognition : [git issue #16](https://github.com/WalkingMachine/sara_commun/issues/16)
+* Arm planner : [git issue #18](https://github.com/WalkingMachine/sara_commun/issues/18)
+* Sound localisation : [git issue #19](https://github.com/WalkingMachine/sara_commun/issues/19)
+* Grasp planner : [git issue #22](https://github.com/WalkingMachine/sara_commun/issues/22)
 
 
 
