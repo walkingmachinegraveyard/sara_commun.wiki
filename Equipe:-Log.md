@@ -8,7 +8,7 @@
 ##Vue d'ensemble
 
 ##Liste des projets
-* [Ros-control] : [git issue #8](https://github.com/WalkingMachine/sara_commun/issues/8)
+* Ros-control : [git issue #8](https://github.com/WalkingMachine/sara_commun/issues/8)
 * [Stack nav](https://github.com/WalkingMachine/sara_commun/issues/10)
 * [Simulation](https://github.com/WalkingMachine/sara_commun/issues/12)
 * [People tracking](https://github.com/WalkingMachine/sara_commun/issues/13)
