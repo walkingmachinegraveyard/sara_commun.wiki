@@ -26,7 +26,7 @@
 ###Les projets en cours
 Ici ce trouve la liste des projets présentement en cours de développement.
 
- * [Modification des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/Projects:-Log:-URDF)
+ * [Modification des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/Projects:-Log:-URDF) : [git issue #24](https://github.com/WalkingMachine/sara_commun/issues/24)
 
 ###Les projets en pause
 Ici ce trouve la liste des projets arrêter et la raison pour.
