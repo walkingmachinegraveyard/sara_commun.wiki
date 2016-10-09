@@ -23,4 +23,4 @@ Carte son et logiciel développé par le laboratoire de robotique de USherbrooke
 * http://introlab.github.io/introlab-ros-pkg/
 * https://sourceforge.net/p/manyears/wiki/Main_Page/
 * https://www.youtube.com/watch?v=uk48rUyvXVI
-Contact : (François Michaud)[francois.michaud@usherbrooke.ca]
+* Contact : [François Michaud](francois.michaud@usherbrooke.ca)
