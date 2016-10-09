@@ -18,8 +18,9 @@ http://www.best-microcontroller-projects.com/sound-origin-direction-finder.html
 
 ***
 
-Carte son et logiciel développé par le laboratoire de robotique de USherbrooke
-https://sourceforge.net/projects/eightsoundsusb/?source=typ_redirect
-http://introlab.github.io/introlab-ros-pkg/
-https://sourceforge.net/p/manyears/wiki/Main_Page/
-https://www.youtube.com/watch?v=uk48rUyvXVI
+Carte son et logiciel développé par le laboratoire de robotique de USherbrooke (IntRoLab)
+* https://sourceforge.net/projects/eightsoundsusb/?source=typ_redirect
+* http://introlab.github.io/introlab-ros-pkg/
+* https://sourceforge.net/p/manyears/wiki/Main_Page/
+* https://www.youtube.com/watch?v=uk48rUyvXVI
+Contact : (François Michaud)[francois.michaud@usherbrooke.ca]
