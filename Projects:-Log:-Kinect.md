@@ -11,4 +11,4 @@
 ### [skeleton_marker](http://wiki.ros.org/skeleton_markers)
 ### [neuro_gesture_kinect](http://wiki.ros.org/TanvirParhar/neuro_gesture_kinect)
 ### [documentation NITE](http://www.openni.ru/wp-content/uploads/2013/02/NITE-Algorithms.pdf)
-### [NITE et OPENNI](http://www.openni.ru/openni-sdk/openni-sdk-history-2/)
+### [sdk Nite et Openni](http://www.openni.ru/openni-sdk/openni-sdk-history-2/)
