@@ -7,6 +7,13 @@
 5. dans le même repertoire : `git clone https://github.com/parhartanvir/neuro_gesture_kinect.git`
 5. dans sara_ws : `catkin_make`
 
+## Lancer la reconnaissance de gestes
+
+1. `roslaunch skeleton_markers markers.launch`
+2. `cd sara_ws/src/sara_commun/neuro_gesture_kinect/data_sets`
+3. `rosrun neuro_gesture_kinect gesture_rec_kinect.py `
+
+
 ## Références
 ### [skeleton_marker](http://wiki.ros.org/skeleton_markers)
 ### [neuro_gesture_kinect](http://wiki.ros.org/TanvirParhar/neuro_gesture_kinect)
