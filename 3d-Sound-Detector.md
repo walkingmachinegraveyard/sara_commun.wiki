@@ -15,3 +15,11 @@ https://cdn-learn.adafruit.com/downloads/pdf/fft-fun-with-fourier-transforms.pdf
 
 Vieux projet de 1971 dans le meme principe:
 http://www.best-microcontroller-projects.com/sound-origin-direction-finder.html
+
+***
+
+Carte son et logiciel développé par le laboratoire de robotique de USherbrooke
+https://sourceforge.net/projects/eightsoundsusb/?source=typ_redirect
+http://introlab.github.io/introlab-ros-pkg/
+https://sourceforge.net/p/manyears/wiki/Main_Page/
+https://www.youtube.com/watch?v=uk48rUyvXVI
