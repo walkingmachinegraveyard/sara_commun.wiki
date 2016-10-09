@@ -10,3 +10,4 @@
 ## Références
 ### [skeleton_marker](http://wiki.ros.org/skeleton_markers)
 ### [neuro_gesture_kinect](http://wiki.ros.org/TanvirParhar/neuro_gesture_kinect)
+http://www.openni.ru/wp-content/uploads/2013/02/NITE-Algorithms.pdf
