@@ -26,6 +26,7 @@ Ici se trouve la liste des projets présentement en cours de développement.
 
  * [Modification des URDFs](https://github.com/WalkingMachine/sara_commun/wiki/Projects:-Log:-URDF) : [git issue #24](https://github.com/WalkingMachine/sara_commun/issues/24) (<b>Daniel</b>)
  * [Développement de la reconnaissance faciale](https://github.com/WalkingMachine/sara_commun/tree/face_recognition) : [git issue #14](https://github.com/WalkingMachine/sara_commun/issues/14) (<b>Lucas, Philippe</b>)
+ * [Détection de la position (Kinect)](https://github.com/WalkingMachine/sara_commun/wiki/Projects:-Log:-URDF) : [git issue #25](https://github.com/WalkingMachine/sara_commun/issues/25) (<b>Jeffrey</b>)
 
 ###Les projets en pause
 Ici se trouve la liste des projets arrêtés.
