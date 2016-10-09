@@ -3,8 +3,10 @@
 1. dans votre repertoire home : `git clone git://github.com/pybrain/pybrain.git`
 2. rajouter au ~/.bashrc la ligne : `export PYTHONPATH=~/pybrain:$PYTHONPATH`
 3. installation NITE 1.5.2
-4. dans sara_ws/src/sara_commun : 'git clone  https://github.com/pirobot/skeleton_markers.git'
+4. dans sara_ws/src/sara_commun : `git clone  https://github.com/pirobot/skeleton_markers.git`
+5. dans le même repertoire : `git clone https://github.com/parhartanvir/neuro_gesture_kinect.git`
 5. dans sara_ws : `catkin_make`
 
+## Références
 ### [skeleton_marker](http://wiki.ros.org/skeleton_markers)
 ### [neuro_gesture_kinect](http://wiki.ros.org/TanvirParhar/neuro_gesture_kinect)
