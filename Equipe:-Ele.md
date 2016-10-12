@@ -7,6 +7,9 @@
 
 ##Vue d'ensemble
 
+##Tutoriel pour souder
+ *[learn.adafruit.com/smt-manufacturing](https://learn.adafruit.com/smt-manufacturing)
+
 ##Liste des projets
 
 ###Les projets en cours
