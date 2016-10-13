@@ -20,6 +20,9 @@ Ici ce trouve la liste des projets présentement en cours de développement.
 
 ###Les projets en pause
 Ici ce trouve la liste des projets arrêter et la raison pour.
+* [Beagle Bone et ecrant tactile](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen)
+
+>Le Beagle Bone avait brisé suite a une surtention 
 
 ###Les projets terminer
 Ici ce trouve les projet terminer et intégrer a S.A.R.A
