@@ -13,5 +13,5 @@ Projet:
 |-------|-------|-----------------|
 |Contres|Risque potentiel de défaillance dû montage||
 ||Fichier pré-compilé pour le XMOS(non modifiable)||
-||Qfn à souder beaucoup de 0402||
+||QFN à souder beaucoup de 0402||
 |-------|-------|-----------------|
