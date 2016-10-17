@@ -4,10 +4,10 @@ Projet:
 
 ||8Sounds|Stm_osxAcousticSL|
 |-------|-------|-----------------|
-|Pour|275$ à faire et 1000$ à acheter|Choix entre 360 et 180 degrés de range|
+|Pour|275$ à faire et 1000$ à acheter|Environ 200$ pour les pièces|
 ||Déjà testé par d'autre équipes et Opensource(Code, Pcb (carte,Micros)|Libraire triangulation disponible|
 ||Triangulation en 3D grâce avec jusqu'à 8 Microphones max|Board de développement disponible|
-||Manyears, package ROS||
+||Manyears, package ROS|Choix entre 360 et 180 degrés de range|
 ||Séparer 4 sources de son différentes||
 ||Traiter 2 sources pour par exemple reconnaitre des personnes||
 |-------|-------|-----------------|
