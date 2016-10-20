@@ -2,6 +2,7 @@
 
 * [[Setup PS3 bluetooth controller|https://github.com/WalkingMachine/sara_commun/wiki/How-to#setup-ps3-bluetooth-controller-httpshelpubuntucomcommunitysixaxis]]
 * [[Plug the drive|https://github.com/WalkingMachine/sara_commun/wiki/How-to#plug-the-drive]]
+* [[Connect to BeagleBone Black|https://github.com/WalkingMachine/sara_commun/wiki/Beagle-Bone-Black---Access]]
 
 
 ##Setup PS3 bluetooth controller (https://help.ubuntu.com/community/Sixaxis)
