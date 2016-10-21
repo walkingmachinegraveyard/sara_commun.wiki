@@ -8,7 +8,6 @@
  * [[Installation]]
  * [[Modules]]
  * [[Competition]]
- * [[How to]]
  * [[Convention de codage]]
  * [[Troubleshooting]]
 
