@@ -1,7 +1,7 @@
 #Table des matière
 
 ##Sara
- * [[Installation du remote_controle]]
+ * [[Installation du remote_control]]
 
 ##Autre
 * [[How to]]
