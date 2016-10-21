@@ -5,7 +5,7 @@
  * [[Equipe: Mec]]
 
 ### Information supplémentairement
- * [[Installation]]
+ * [Installation](https://github.com/WalkingMachine/sara_install/blob/master/README.md)
  * [[Liste des tutoriels]]
  * [[Modules]]
  * [[Competition]]
