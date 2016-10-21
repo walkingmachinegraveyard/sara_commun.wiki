@@ -10,7 +10,7 @@ Pour commencer vous avez besoin de créer une conection avec l'ordi qui controle
 
 Deux choix de methode:
 * [#Command-line]
-* [#Interface]
+* [https://github.com/WalkingMachine/sara_commun/wiki/Installation-du-remote_control#interface]
 
 #Command line
 
