@@ -6,7 +6,7 @@
 
 ### Information supplémentairement
  * [[Installation]]
- * [[Liste-des-tutoriels]]
+ * [[Liste des tutoriels]]
  * [[Modules]]
  * [[Competition]]
  * [[Convention de codage]]
