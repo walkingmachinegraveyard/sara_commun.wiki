@@ -10,3 +10,5 @@ Follow this [[link|https://www.tensorflow.org/versions/r0.11/get_started/os_setu
 * Face recognition
 * Gender recognition
 * Object recognition
+
+* Learning machine host on Globotech server
