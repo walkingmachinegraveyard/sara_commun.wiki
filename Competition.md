@@ -1,3 +1,4 @@
+###Not ready yet : [[2017 Robocup@home rulebook|http://latex.aslushnikov.com/compile?git=git://github.com/RoboCupAtHome/RuleBook.git&target=Rulebook.tex]]
 ###See [[2016 Robocup@home rulebook|https://docs.google.com/viewer?a=v&pid=sites&srcid=cm9ib2N1cGF0aG9tZS5vcmd8cm9ib2N1cC1ob21lfGd4OjU4YjU2NjY2ZjE0MjdlYWM]] for more informations
 
 #Stage 1
