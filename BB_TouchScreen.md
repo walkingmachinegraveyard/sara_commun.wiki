@@ -1,6 +1,7 @@
 #Table des matieres
  * [Info generale](#info_generale)
  * [Specifiquation](#specifiquation)
+ * [Connexion](#connexion)
 
 #Info generale
 Tout les document utile se retrouve dans les 2 CD contenu dans la boite de l’écran tactile.
@@ -11,6 +12,7 @@ Tout les document utile se retrouve dans les 2 CD contenu dans la boite de l’�
 
 [Beagle Bone](http://www.elinux.org/Beagleboard:BeagleBoneBlack)
 
+#Connexion
 ##Using SSH
 Connect the beagle bone to your usb with the micro usb connector.
 Open your terminal and write : 
