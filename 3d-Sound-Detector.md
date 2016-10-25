@@ -1,6 +1,7 @@
 #Table des matière
 
-[[3d Sound Detector : Pour et contres]]
+###[[3d Sound Detector : Pour et contres]]
+
 
 Document sur algo déjà développer pour détecter d’où proviens le son: 
 http://www.st.com/content/ccc/resource/technical/document/user_manual/0a/02/44/9e/89/77/46/c6/DM00239859.pdf/files/DM00239859.pdf/jcr:content/translations/en.DM00239859.pdf
