@@ -4,7 +4,7 @@
 
 ##Caffe
 ### - [[Installation|http://caffe.berkeleyvision.org/installation.html]]
-### - [[caffe models|http://www.openu.ac.il/home/hassner/projects/cnn_agegender/cnn_age_gender_models_and_data.0.0.2.zip]]
+### - [[age and gender classification caffe model|http://www.openu.ac.il/home/hassner/projects/cnn_agegender/cnn_age_gender_models_and_data.0.0.2.zip]]
 ### - Easy start
 1. make sure caffe repo is compile with make
 2. current directory is caffe folder
