@@ -2,6 +2,7 @@
 Voir c'est lien pour plus d'information
 * http://wiki.ros.org/ROS/Tutorials/MultipleMachines
 * http://wiki.ros.org/ROS/NetworkSetup
+* https://help.ubuntu.com/community/WifiDocs/WirelessAccessPoint
 
 > Un document est disponible dans le repo [sara_install](https://github.com/WalkingMachine/sara_install/blob/master/remote_setup.md), mais je vous recommande de suivre le tutoriel afin de bien comprendre les manipulations.
 
