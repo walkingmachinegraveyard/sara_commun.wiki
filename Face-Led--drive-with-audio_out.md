@@ -14,3 +14,4 @@
 * http://elm-chan.org/works/akilcd/report_e.html
 * http://forum.arduino.cc/index.php?PHPSESSID=q56da7frf49n75msq9f98vp3p6&topic=37689.15
 * https://bochovj.wordpress.com/2013/06/23/sound-analysis-in-arduino/
+* http://www.instructables.com/id/Arduino-Frequency-Detection/
