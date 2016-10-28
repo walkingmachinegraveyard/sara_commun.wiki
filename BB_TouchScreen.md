@@ -1,6 +1,7 @@
 ##Table des matières
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#description-du-projet)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#mise-en-place)
+  * [Hardware Requis](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen/_edit#hardware-requis)
 * [Utilisation](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#utilisation)
 * [Spécification du Board](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#sp%C3%A9cification-du-board)
 * [Ressource](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#ressource)
@@ -8,6 +9,7 @@
 ##Description du projet
 
 ##Mise en place
+###Hardware Requis
 
 ##Utilisation
 
