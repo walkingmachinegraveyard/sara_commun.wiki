@@ -31,3 +31,4 @@
 > WM/Élé/Divers Documents/Documentation/BBB-EXP-C/
 
 * ChipseeBeagleBoneBlack_User Manual_V1.0.2.pdf
+* Chipsee_Embedded_Industrial_Computer_Android_User_Manual_V1.0.1.pdf
