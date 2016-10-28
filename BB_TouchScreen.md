@@ -2,6 +2,7 @@
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#description-du-projet)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#mise-en-place)
 * [Utilisation](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#utilisation)
+* [Spécification du Board](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#sp%C3%A9cification-du-board)
 * [Ressource](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#ressource)
 
 ##Description du projet
@@ -9,5 +10,20 @@
 ##Mise en place
 
 ##Utilisation
+
+##Spécification du Board
+* 7" Capacitive Touchscreen; 1024 x 600 resolution
+* 5-point capacitive touch, with Armorplate Glass
+* 3-axis digital accelerometer
+* 1 audio out
+* 1 mic- or line-in (configurable via Jumper)
+* 2 RS232 ports
+* 2 RS485 ports
+* 1 CAN bus
+* Buzzer
+* 5 User Keys
+* Power button, Reset button and LED's
+* Supported by Android 4.1 and WinCE 6.0
+* 5V DC input
 
 ##Ressource
