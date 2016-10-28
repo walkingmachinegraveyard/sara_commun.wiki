@@ -18,6 +18,7 @@ Ici ce trouve la liste des projets présentement en cours de développement.
  * [Création de nouvelle battries](https://github.com/WalkingMachine/sara_commun/wiki/Battries)
  * [Intégration de la communication CAN](https://github.com/WalkingMachine/WM-CanOpen/wiki/Home)
  * [Contrôle des led du visage par l'audio-out](https://github.com/WalkingMachine/sara_commun/wiki/Face-Led--drive-with-audio_out)
+
 ###Les projets en pause
 Ici ce trouve la liste des projets arrêter et la raison pour.
 * [Beagle Bone et ecrant tactile](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen)
