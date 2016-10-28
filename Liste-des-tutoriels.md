@@ -5,6 +5,7 @@
 
 ##Autre
 * [[How to]]
+* [Template pour faire page de wiki](https://github.com/WalkingMachine/sara_commun/wiki/Template_Project_Page)
 
 ##Ele
  * [Commencer a programmer pour Board stm32](https://github.com/WalkingMachine/sara_commun/wiki/Start-with-stm32)
