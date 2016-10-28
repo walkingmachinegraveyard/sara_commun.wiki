@@ -1,7 +1,7 @@
 ##Table des matières
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#description-du-projet)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#mise-en-place)
-  * [Hardware Requis](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen/_edit#hardware-requis)
+  * [Hardware Requis](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#hardware-requis)
 * [Utilisation](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#utilisation)
 * [Spécification du Board](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#sp%C3%A9cification-du-board)
 * [Ressource](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#ressource)
@@ -10,7 +10,12 @@
 
 ##Mise en place
 ###Hardware Requis
-
+ - BeagleBoneBlack
+ - Chipsee BeagleBoneBlack expansion board
+ - Micro SD card and card reader
+ - 5V power adapter
+ - Micro USB cable
+ - Common serial cable or USB to serial cable
 ##Utilisation
 
 ##Spécification du Board
@@ -35,3 +40,5 @@
 * ChipseeBeagleBoneBlack_User Manual_V1.0.2.pdf
 * Chipsee_Embedded_Industrial_Computer_Android_User_Manual_V1.0.1.pdf
 * [Site où est vendu le board](http://www.logicsupply.com/bbb-exp-c/)
+Lien pour le CAN sur le beagle
+* http://inspire.logicsupply.com/2014/06/cbb-serial-automotive-can-bus.html
