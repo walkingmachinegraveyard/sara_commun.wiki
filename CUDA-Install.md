@@ -1,5 +1,7 @@
 # Install CUDA
 
+This will uninstall de Nouveau driver and replace them with the nvidia driver.
+
 1. ```wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_8.0.44-1_amd64.deb```
 2. ```sudo dpkg -i cuda-repo-ubuntu14_04_8.0.44-1_amd64.deb```
 3. ```sudo apt-get update```
