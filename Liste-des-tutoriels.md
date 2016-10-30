@@ -13,5 +13,6 @@
 
 ##Log
 * [wiki.ros.org] (http://wiki.ros.org/)
+* [write img to sd card](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 
 ##Mec
