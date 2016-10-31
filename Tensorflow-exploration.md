@@ -6,7 +6,7 @@
 
 ##Launch
 * rosrun usb_cam usb_cam_node
-* roslaunch wm_tensorflow 
+* roslaunch wm_tensorflow object_recognition.launch
 
 
 
