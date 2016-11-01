@@ -2,5 +2,5 @@
 1. change line <b>480</b> of <b>/opt/ros/indigo/lib/python2.7/dist-packages/xdot/xdot.py</b> for 
 
     ```c++ 
-return int(self.read_code()) -> return int(float(self.read_code()))
+return int(float(self.read_code()))
 ```
