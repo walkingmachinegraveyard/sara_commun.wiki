@@ -1,3 +1,9 @@
+> Cette page est en construction
+
+- [ ] Montrer comment faire un projet
+- [ ] Montrer commment programmer et changer parametre
+- [ ] Montrer comment défenire des define de facons globales
+
 ##Table des matières
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/Instalation-de-AvrStudio-et-extentions-utiles#description-du-projet)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/Instalation-de-AvrStudio-et-extentions-utiles#mise-en-place)
