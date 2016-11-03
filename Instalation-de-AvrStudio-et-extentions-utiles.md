@@ -18,6 +18,6 @@ Tools->Extention and Updates...->Availible Downloads
 ###Naggy
 Naggy permet de metre en grisatre les section qui ne seront pas compiler du a une condition de define non respecter.
 Il peut souvent aidez dans le cas d'un code complex contenant plusieur fichier.
-https://github.com/saaadhu/naggy
+> https://github.com/saaadhu/naggy
 
 ##Ressource
