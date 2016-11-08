@@ -10,8 +10,9 @@
 ##Description du projet
 Utiliser l'écrant toutch resistif affin d'afficher des information utiles a propos de S.A.R.A.
 Les fichier donner son basé sur ceci: http://www.ti.com/tool/tmdssk3358
+
 ##Problématiques
-Le kernel vien en plusieur version précompiler et donne le moyen de le construire nous meme, cependant le kernel et les outil son vieu et la librairie gcc a changer depuis: `arm-arago-linux-gnueabi- => arm-linux-gnueabihf-`
+Le kernel viens en plusieurs version pré-compiler et donne le moyen de le construire nous même, cependant le kernel et les outil son vieux et la librairie gcc a changer depuis: `arm-arago-linux-gnueabi- => arm-linux-gnueabihf-`
 
 
 Note de Salco
