@@ -1,5 +1,6 @@
 ##Table des matières
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#description-du-projet)
+* [Problématiques](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#probl%C3%A9matiques)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#mise-en-place)
   * [Hardware Requis](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#hardware-requis)
 * [Utilisation](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#utilisation)
@@ -7,6 +8,14 @@
 * [Ressource](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#ressource)
 
 ##Description du projet
+Utiliser l'écrant toutch resistif affin d'afficher des information utiles a propos de S.A.R.A.
+Les fichier donner son basé sur ceci: http://www.ti.com/tool/tmdssk3358
+##Problématiques
+Le kernel vien en plusieur version précompiler et donne le moyen de le construire nous meme, cependant le kernel et les outil son vieu et la librairie gcc a changer depuis: `arm-arago-linux-gnueabi- => arm-linux-gnueabihf-`
+
+
+Note de Salco
+A moins que vous ayez beaucoup de temps devant vous et que vous ayez un excellente maîtrise du cross-compilage sur le BeagleBoardBlack, il est conseiller d'utiliser les images disponible dans le drive qui on déjà été tester.
 
 ##Mise en place
 ###Hardware Requis
@@ -36,9 +45,3 @@
 ##Ressource
 > Tout les documents cité plus bas se trouve dans le google drive de Walking a cette endroit:
 > WM/Élé/Divers Documents/Documentation/BBB-EXP-C/
-
-* ChipseeBeagleBoneBlack_User Manual_V1.0.2.pdf
-* Chipsee_Embedded_Industrial_Computer_Android_User_Manual_V1.0.1.pdf
-* [Site où est vendu le board](http://www.logicsupply.com/bbb-exp-c/)
-Lien pour le CAN sur le beagle
-* http://inspire.logicsupply.com/2014/06/cbb-serial-automotive-can-bus.html
