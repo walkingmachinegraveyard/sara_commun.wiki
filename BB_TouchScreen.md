@@ -15,6 +15,7 @@ Les fichier donner son basé sur ceci: http://www.ti.com/tool/tmdssk3358
 ##Problématiques
 Le kernel viens en plusieurs version pré-compiler et donne le moyen de le construire nous même, cependant le kernel et les outil son vieux et la librairie gcc a changer depuis: `arm-arago-linux-gnueabi- => arm-linux-gnueabihf-`
 
+> ya un probleme avec la solution de nfs si ya une deconection sa gelle , voire rsync pour pt solutioner
 
 Note de Salco
 A moins que vous ayez beaucoup de temps devant vous et que vous ayez un excellente maîtrise du cross-compilage sur le BeagleBoardBlack, il est conseiller d'utiliser les images disponible dans le drive qui on déjà été tester.
