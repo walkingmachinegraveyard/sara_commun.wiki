@@ -21,10 +21,41 @@ A moins que vous ayez beaucoup de temps devant vous et que vous ayez un excellen
 
 ##Mise en place
 ###Setup Nfs server
+####Server
 > Cette partie est inspiré de ce site: https://help.ubuntu.com/community/SettingUpNFSHowTo
+
 Pour éviter de compiler les projets sur le beagleboard black il est nécessaire d’établir un serveur share en local.
 faire cette commande pour savoir si vous l'avez d'installez dans le beagleboard:
+
 `dpkg -l | grep nfs-kernel-server`
+
+> Note: La dernière version du package sur le beagleboard  
+>     Debian Version: 1:1.2.6-4 Architecture: armhf
+
+si vous ne l'avez pas installer le:  
+`apt-get install nfs-kernel-server`
+
+créer un dossier de share:  
+`mkdir -p /export/qtprojects `  
+Linker le dossier shared avec le reel dossier workspace:  
+`mount --bind /home/debian/workspace /export/qtprojects`  
+Pour que ce soit permanent ecriver dans le fichier `/etc/fstab` cette commande:  
+`/home/debian/workspace /export/qtprojects   none    bind  0  0`  
+
+Afin d'exporter sur le reseau local vous devez ajouter les lignes suivante a `/etc/exports` :  
+`/export 192.168.0.0/255.255.255.0(rw,fsid=0,insecure,no_subtree_check,async)`  
+`/export/qtprojects 192.168.0.0/255.255.255.0(rw,sync,insecure,no_subtree_check)`  
+
+Redémarrer le service:  
+`service nfs-kernel-server restart`  
+
+####Client
+Installer le package:  
+`apt-get install nfs-common `  
+faite la commande suivante pour tout inclure facilement:  
+`mount -t nfs -o proto=tcp,port=2049 <nfs-server-IP>:/ /mnt`  
+Pour que ce sois permanant au clien ecriver le dans `/etc/fstab` :  
+`<nfs-server-IP>:/   /mnt   nfs    auto  0  0`  
 
 ###Hardware Requis
  - BeagleBoneBlack
