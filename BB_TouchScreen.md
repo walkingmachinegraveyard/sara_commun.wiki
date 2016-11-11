@@ -78,7 +78,6 @@ Pour que ce sois permanant au clien ecriver le dans `/etc/fstab` :
 * Buzzer
 * 5 User Keys
 * Power button, Reset button and LED's
-* Supported by Android 4.1 and WinCE 6.0
 * 5V DC input
 
 ##Ressource
