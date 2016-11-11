@@ -2,6 +2,7 @@
 * [Description du projet](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#description-du-projet)
 * [Problématiques](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#probl%C3%A9matiques)
 * [Mise en place](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#mise-en-place)
+  * [Setup Nfs server](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#setup-nfs-server)
   * [Hardware Requis](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#hardware-requis)
 * [Utilisation](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#utilisation)
 * [Spécification du Board](https://github.com/WalkingMachine/sara_commun/wiki/BB_TouchScreen#sp%C3%A9cification-du-board)
@@ -19,6 +20,12 @@ Note de Salco
 A moins que vous ayez beaucoup de temps devant vous et que vous ayez un excellente maîtrise du cross-compilage sur le BeagleBoardBlack, il est conseiller d'utiliser les images disponible dans le drive qui on déjà été tester.
 
 ##Mise en place
+###Setup Nfs server
+> Cette partie est inspiré de ce site: https://help.ubuntu.com/community/SettingUpNFSHowTo
+Pour éviter de compiler les projets sur le beagleboard black il est nécessaire d’établir un serveur share en local.
+faire cette commande pour savoir si vous l'avez d'installez dans le beagleboard:
+`dpkg -l | grep nfs-kernel-server`
+
 ###Hardware Requis
  - BeagleBoneBlack
  - Chipsee BeagleBoneBlack expansion board
