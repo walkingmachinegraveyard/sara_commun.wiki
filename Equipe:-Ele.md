@@ -17,7 +17,6 @@ Ici ce trouve la liste des projets présentement en cours de développement.
  * [Détection de la provenance d'un son en 3D](https://github.com/WalkingMachine/sara_commun/wiki/3d-Sound-Detector)
  * [Création de nouvelle battries](https://github.com/WalkingMachine/sara_commun/wiki/Battries)
  * [Intégration de la communication CAN](https://github.com/WalkingMachine/WM-CanOpen/wiki/Home)
- * [Contrôle des led du visage](https://github.com/WalkingMachine/sara_commun/wiki/Face-Led--drive-with-audio_out)
 
 ###Les projets en pause
 Ici ce trouve la liste des projets arrêter et la raison pour.
@@ -27,5 +26,5 @@ Ici ce trouve la liste des projets arrêter et la raison pour.
 
 ###Les projets terminer
 Ici ce trouve les projet terminer et intégrer a S.A.R.A
-
+ * [Contrôle des led du visage](https://github.com/WalkingMachine/sara_commun/wiki/Face-Led--drive-with-audio_out)
  * [Ampli-op redresseur 0-5V](https://github.com/WalkingMachine/sara_commun/wiki/Face-Led--drive-with-audio_out)
