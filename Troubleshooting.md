@@ -4,3 +4,6 @@
     ```c++ 
 return int(float(self.read_code()))
 ```
+
+##[[publisher is created but data is not publish on first time|http://answers.ros.org/question/65774/publisher-not-publishing-on-topic/]]
+1. add publisher_name.get_num_connections() (python) or publisher_name.getNumSubscribers() (c++) after creating your publisher and wait for it to be at least 1. This will ensure your publisher is created before publishing.
