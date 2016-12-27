@@ -2,7 +2,7 @@ Refer to this : http://duckietown.mit.edu/media/pdfs/1rpRisFoCYUm0XT78j-nAYidlh-
 
 * All modules will be created in "sara_ws/src/sara_api/include/sara_api/module_name.py"
 * setup.py is needed in "sara_ws/src/sara_api/setup.py"
-* \__init__.py is needed in "sara_ws/src/sara_api/include/__init__.py
+* \__init__.py is needed in "sara_ws/src/sara_api/include/\__init__.py
 * catkin_make once your module is ready
 
 ## Calling the api from another package
