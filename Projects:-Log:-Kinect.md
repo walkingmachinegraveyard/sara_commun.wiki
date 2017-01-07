@@ -10,6 +10,8 @@
 ## Update Kinect 2 (Xbox one)
 
 1. https://github.com/code-iai/iai_kinect2
+2. roslaunch iai_kinect2 kinect.launch (mettre tf_publish à true)
+3.
 
 ## Lancer la reconnaissance de gestes
 
