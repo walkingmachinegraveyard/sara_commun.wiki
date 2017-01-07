@@ -7,6 +7,10 @@
 5. dans le même repertoire : `git clone https://github.com/parhartanvir/neuro_gesture_kinect.git`
 5. dans sara_ws : `catkin_make`
 
+## Update Kinect 2 (Xbox one)
+
+1. https://github.com/code-iai/iai_kinect2
+
 ## Lancer la reconnaissance de gestes
 
 1. `roslaunch skeleton_markers markers.launch`
